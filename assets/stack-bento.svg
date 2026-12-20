@@ -1,0 +1,82 @@
+<svg width="846" height="268" viewBox="0 0 846 268" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Technical Architecture and Stack — Client, Backend, AI, and Infrastructure">
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .hdr { font-size: 11px; font-weight: 600; fill: #9e9e9e; letter-spacing: 1.5px; }
+    .flow { font-size: 11.5px; font-weight: 500; fill: #9e9e9e; }
+    .arr { fill: #4ade80; }
+    .card { fill: #0a0a0a; stroke: #222222; stroke-width: 1; }
+    .ctitle { font-size: 10.5px; font-weight: 700; fill: #d4d4d4; letter-spacing: 1.2px; }
+    .cnum { fill: #6b6b6b; font-weight: 600; }
+    .item { font-size: 12px; font-weight: 500; fill: #e5e7eb; }
+    .dim { font-weight: 400; fill: #9e9e9e; }
+  </style>
+
+  <!-- Outer card frame -->
+  <rect x="0.5" y="0.5" width="845" height="267" rx="4.5" fill="#000000" stroke="#262626" stroke-width="1"/>
+
+  <!-- Header strip -->
+  <text x="30" y="25" class="sans hdr">TECHNICAL ARCHITECTURE &amp; STACK</text>
+  <text x="816" y="25" text-anchor="end" class="mono flow">Client <tspan class="arr">&#8594;</tspan> Backend <tspan class="arr">&#8594;</tspan> AI <tspan class="arr">&#8594;</tspan> Infra</text>
+  <line x1="30" y1="36" x2="816" y2="36" stroke="#1f1f1f" stroke-width="1"/>
+
+  <!-- Card 01: MOBILE & DESKTOP CLIENT -->
+  <g>
+    <rect x="30" y="46" width="386" height="100" rx="4" class="card"/>
+    <circle cx="46" cy="63" r="3.2" fill="#4ade80"/>
+    <text x="56" y="67" class="sans ctitle"><tspan class="cnum">01 &#183; </tspan>MOBILE &amp; DESKTOP CLIENT</text>
+    <rect x="44" y="81" width="4" height="4" rx="1" fill="#4ade80" opacity="0.7"/>
+    <text x="56" y="86" class="sans item">Flutter <tspan class="dim">(Dart &#183; Riverpod)</tspan></text>
+    <rect x="44" y="98" width="4" height="4" rx="1" fill="#4ade80" opacity="0.7"/>
+    <text x="56" y="103" class="sans item">Android <tspan class="dim">(Kotlin &#183; Jetpack Compose &#183; Glance)</tspan></text>
+    <rect x="44" y="115" width="4" height="4" rx="1" fill="#4ade80" opacity="0.7"/>
+    <text x="56" y="120" class="sans item">iOS <tspan class="dim">(Swift &#183; SwiftUI &#183; WidgetKit)</tspan></text>
+    <rect x="44" y="132" width="4" height="4" rx="1" fill="#4ade80" opacity="0.7"/>
+    <text x="56" y="137" class="sans item">Tauri <tspan class="dim">&#183;</tspan> C# WinForms</text>
+  </g>
+
+  <!-- Card 02: BACKEND & SYSTEMS -->
+  <g>
+    <rect x="430" y="46" width="386" height="100" rx="4" class="card"/>
+    <circle cx="446" cy="63" r="3.2" fill="#38bdf8"/>
+    <text x="456" y="67" class="sans ctitle"><tspan class="cnum">02 &#183; </tspan>BACKEND &amp; SYSTEMS</text>
+    <rect x="444" y="81" width="4" height="4" rx="1" fill="#38bdf8" opacity="0.7"/>
+    <text x="456" y="86" class="sans item">Rust <tspan class="dim">(Axum &#183; Tokio &#183; Single-Binary CLI)</tspan></text>
+    <rect x="444" y="98" width="4" height="4" rx="1" fill="#38bdf8" opacity="0.7"/>
+    <text x="456" y="103" class="sans item">TypeScript &amp; Node.js <tspan class="dim">(NestJS)</tspan></text>
+    <rect x="444" y="115" width="4" height="4" rx="1" fill="#38bdf8" opacity="0.7"/>
+    <text x="456" y="120" class="sans item">Python <tspan class="dim">(FastAPI &#183; Crawling &#183; NLP)</tspan></text>
+    <rect x="444" y="132" width="4" height="4" rx="1" fill="#38bdf8" opacity="0.7"/>
+    <text x="456" y="137" class="sans item">Java <tspan class="dim">(Spring &#183; Thymeleaf)</tspan></text>
+  </g>
+
+  <!-- Card 03: AI & MEDIA PIPELINES -->
+  <g>
+    <rect x="30" y="156" width="386" height="100" rx="4" class="card"/>
+    <circle cx="46" cy="173" r="3.2" fill="#a78bfa"/>
+    <text x="56" y="177" class="sans ctitle"><tspan class="cnum">03 &#183; </tspan>AI &amp; MEDIA PIPELINES</text>
+    <rect x="44" y="191" width="4" height="4" rx="1" fill="#a78bfa" opacity="0.7"/>
+    <text x="56" y="196" class="sans item">Multi-Agent Engineering <tspan class="dim">(Claude &#183; Codex &#183; Agy)</tspan></text>
+    <rect x="44" y="208" width="4" height="4" rx="1" fill="#a78bfa" opacity="0.7"/>
+    <text x="56" y="213" class="sans item">Local OpenAI Gateways &amp; Self-Hosted Chat</text>
+    <rect x="44" y="225" width="4" height="4" rx="1" fill="#a78bfa" opacity="0.7"/>
+    <text x="56" y="230" class="sans item">On-Device Manga OCR &amp; Typesetting</text>
+    <rect x="44" y="242" width="4" height="4" rx="1" fill="#a78bfa" opacity="0.7"/>
+    <text x="56" y="247" class="sans item">KakaoTalk AI Support Chatbots</text>
+  </g>
+
+  <!-- Card 04: INFRA, CI/CD & SECOPS -->
+  <g>
+    <rect x="430" y="156" width="386" height="100" rx="4" class="card"/>
+    <circle cx="446" cy="173" r="3.2" fill="#f59e0b"/>
+    <text x="456" y="177" class="sans ctitle"><tspan class="cnum">04 &#183; </tspan>INFRA, CI/CD &amp; SECOPS</text>
+    <rect x="444" y="191" width="4" height="4" rx="1" fill="#f59e0b" opacity="0.7"/>
+    <text x="456" y="196" class="sans item">Fastlane <tspan class="dim">&#183;</tspan> GitHub Actions <tspan class="dim">&#183;</tspan> Docker</text>
+    <rect x="444" y="208" width="4" height="4" rx="1" fill="#f59e0b" opacity="0.7"/>
+    <text x="456" y="213" class="sans item">Tailscale Mesh &amp; Linux/Mac/Win Home-Lab</text>
+    <rect x="444" y="225" width="4" height="4" rx="1" fill="#f59e0b" opacity="0.7"/>
+    <text x="456" y="230" class="sans item">MS SQL Log &amp; Firewall Automation</text>
+    <rect x="444" y="242" width="4" height="4" rx="1" fill="#f59e0b" opacity="0.7"/>
+    <text x="456" y="247" class="sans item">Air-Gapped Enterprise IT &amp; Device QA</text>
+  </g>
+</svg>

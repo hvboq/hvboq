@@ -1,0 +1,14 @@
+# Prevent accidental commits of local resumes, PII documents, secrets, and freelance assets
+*.docx
+*.pdf
+*.hwp
+*.hwpx
+*.xlsx
+.env
+.env.*
+*.pem
+*.key
+kmong-assets/
+scratch/
+tmp/
+.DS_Store

@@ -1,0 +1,113 @@
+<svg width="846" height="228" viewBox="0 0 846 228" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DongMin Yeo (@hvboq) — Full-Stack, Native Mobile and Self-Hosted AI Systems Engineer">
+  <defs>
+    <clipPath id="hero-clip">
+      <rect x="1" y="1" width="844" height="226" rx="4"/>
+    </clipPath>
+    <radialGradient id="emerald-glow" cx="88%" cy="14%" r="48%">
+      <stop offset="0%" stop-color="#4ade80" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4ade80" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .status { font-size: 11px; font-weight: 600; fill: #4ade80; letter-spacing: 1.5px; }
+    .handle { font-size: 12.5px; font-weight: 500; fill: #9e9e9e; }
+    .handle-strong { fill: #d4d4d4; font-weight: 600; }
+    .name { font-size: 27px; font-weight: 800; fill: #f3f4f6; letter-spacing: -0.3px; }
+    .name-kr { font-size: 18px; font-weight: 600; fill: #9e9e9e; letter-spacing: 0px; }
+    .role { font-size: 14.5px; font-weight: 600; fill: #4ade80; }
+    .phil { font-size: 12.5px; font-weight: 400; fill: #a3a3a3; }
+    .card-bg { fill: #0a0a0a; stroke: #222222; stroke-width: 1; }
+    .card-hdr { font-size: 10px; font-weight: 600; fill: #6b6b6b; letter-spacing: 1.4px; }
+    .card-val { font-size: 15px; font-weight: 700; fill: #e5e7eb; }
+    .card-sub { font-size: 11px; font-weight: 400; fill: #9e9e9e; }
+    .pulse-ring { animation: pulse 2.8s ease-in-out infinite; }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.28; }
+      50% { opacity: 0.08; }
+    }
+  </style>
+
+  <!-- Outer card frame -->
+  <rect x="0.5" y="0.5" width="845" height="227" rx="4.5" fill="#000000" stroke="#262626" stroke-width="1"/>
+
+  <!-- Clipped ambient glow & top-right geometric matrix accent -->
+  <g clip-path="url(#hero-clip)">
+    <rect x="0" y="0" width="846" height="228" fill="url(#emerald-glow)"/>
+    <rect x="1" y="1" width="844" height="2" fill="url(#top-accent)"/>
+
+    <!-- Subtle top-right terminal grid geometry -->
+    <g opacity="0.65">
+      <line x1="656" y1="42" x2="816" y2="42" stroke="#1c1c1c" stroke-width="1"/>
+      <line x1="696" y1="62" x2="816" y2="62" stroke="#181818" stroke-width="1"/>
+      <line x1="736" y1="82" x2="816" y2="82" stroke="#141414" stroke-width="1"/>
+      <rect x="748" y="48" width="9" height="9" rx="2" fill="#0e4429"/>
+      <rect x="761" y="48" width="9" height="9" rx="2" fill="#0e4429"/>
+      <rect x="774" y="48" width="9" height="9" rx="2" fill="#006d32"/>
+      <rect x="787" y="48" width="9" height="9" rx="2" fill="#26a641"/>
+      <rect x="800" y="48" width="9" height="9" rx="2" fill="#4ade80" opacity="0.75"/>
+      <rect x="761" y="61" width="9" height="9" rx="2" fill="#171717"/>
+      <rect x="774" y="61" width="9" height="9" rx="2" fill="#0e4429"/>
+      <rect x="787" y="61" width="9" height="9" rx="2" fill="#006d32"/>
+      <rect x="800" y="61" width="9" height="9" rx="2" fill="#26a641" opacity="0.8"/>
+      <rect x="787" y="74" width="9" height="9" rx="2" fill="#0e4429"/>
+      <rect x="800" y="74" width="9" height="9" rx="2" fill="#006d32"/>
+      <rect x="800" y="87" width="9" height="9" rx="2" fill="#171717"/>
+    </g>
+  </g>
+
+  <!-- Top status bar -->
+  <circle cx="35" cy="24" r="6.5" fill="#4ade80" class="pulse-ring"/>
+  <circle cx="35" cy="24" r="3.2" fill="#4ade80"/>
+  <text x="48" y="28" class="sans status">LIVE PROFILE</text>
+  <text x="816" y="28" text-anchor="end" class="mono handle"><tspan class="handle-strong">@hvboq</tspan> &#183; Seoul, KR</text>
+
+  <!-- Main hero typography -->
+  <text x="30" y="67" class="sans name">DongMin Yeo<tspan dx="8" class="name-kr">(여동민)</tspan></text>
+  <text x="30" y="92" class="sans role">Full-Stack, Native Mobile &amp; Self-Hosted AI Systems Engineer</text>
+  <text x="30" y="114" class="sans phil">From air-gapped hardware &amp; local LLM servers to Rust backends and Kotlin / Swift / Flutter apps.</text>
+
+  <!-- Bottom 4-column metric bento cards -->
+  <!-- Card 1: EXPERIENCE -->
+  <g>
+    <rect x="30" y="132" width="186" height="76" rx="4" class="card-bg"/>
+    <circle cx="45" cy="147.5" r="2.8" fill="#4ade80"/>
+    <text x="54" y="151" class="sans card-hdr">EXPERIENCE</text>
+    <text x="42" y="174" class="sans card-val">4+ Years</text>
+    <text x="42" y="194" class="sans card-sub">Finance &#183; Kiosk &#183; Mobile</text>
+  </g>
+
+  <!-- Card 2: CORE STACK -->
+  <g>
+    <rect x="230" y="132" width="186" height="76" rx="4" class="card-bg"/>
+    <circle cx="245" cy="147.5" r="2.8" fill="#38bdf8"/>
+    <text x="254" y="151" class="sans card-hdr">CORE STACK</text>
+    <text x="242" y="174" class="sans card-val">Rust &#183; Kotlin &#183; Swift</text>
+    <text x="242" y="194" class="sans card-sub">Flutter &#183; TS &#183; Python</text>
+  </g>
+
+  <!-- Card 3: AI SYSTEMS -->
+  <g>
+    <rect x="430" y="132" width="186" height="76" rx="4" class="card-bg"/>
+    <circle cx="445" cy="147.5" r="2.8" fill="#a78bfa"/>
+    <text x="454" y="151" class="sans card-hdr">AI SYSTEMS</text>
+    <text x="442" y="174" class="sans card-val">On-Device &amp; Local</text>
+    <text x="442" y="194" class="sans card-sub">OCR &#183; LLM &#183; Multi-Agent</text>
+  </g>
+
+  <!-- Card 4: CERTIFIED -->
+  <g>
+    <rect x="630" y="132" width="186" height="76" rx="4" class="card-bg"/>
+    <circle cx="645" cy="147.5" r="2.8" fill="#f59e0b"/>
+    <text x="654" y="151" class="sans card-hdr">CERTIFIED</text>
+    <text x="642" y="174" class="sans card-val">6 Tech Licenses</text>
+    <text x="642" y="194" class="sans card-sub">정보처리산업기사 &#183; OCAJP+</text>
+  </g>
+</svg>
